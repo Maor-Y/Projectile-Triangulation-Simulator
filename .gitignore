@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Generated output files
+*.pdf
+*.png
